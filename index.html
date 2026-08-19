@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eva O. Arceo-Gómez — Economist</title>
+<meta name="description" content="Eva O. Arceo-Gómez is an economist working on labor and gender economics, based at CIDE in Mexico City.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F7F6F2;
+    --ink:#191815;
+    --muted:#6C6A63;
+    --faint:#9A988F;
+    --line:#DFDDD4;
+    --accent:#3E5C50;      /* deep, quiet eucalyptus — used sparingly */
+    --maxw:920px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"IBM Plex Sans",system-ui,sans-serif;
+    font-weight:300;
+    font-size:17px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  a{color:inherit;text-decoration:none;}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px;}
+
+  /* ---- utility label (mono, tracked) ---- */
+  .eyebrow{
+    font-family:"IBM Plex Mono",monospace;
+    font-size:11.5px;
+    letter-spacing:0.18em;
+    text-transform:uppercase;
+    color:var(--faint);
+    font-weight:500;
+  }
+
+  /* ---- nav ---- */
+  header.nav{
+    position:sticky;top:0;z-index:50;
+    background:color-mix(in srgb,var(--paper) 88%, transparent);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{
+    max-width:var(--maxw);margin:0 auto;padding:16px 28px;
+    display:flex;align-items:baseline;justify-content:space-between;gap:20px;
+  }
+  .brand{
+    font-family:"Fraunces",serif;font-weight:400;font-size:19px;letter-spacing:-0.01em;
+    white-space:nowrap;
+  }
+  .brand span{color:var(--accent);}
+  nav.links{display:flex;gap:22px;flex-wrap:wrap;}
+  nav.links a{
+    font-family:"IBM Plex Mono",monospace;
+    font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted);
+    padding-bottom:3px;border-bottom:1.5px solid transparent;transition:color .18s,border-color .18s;
+  }
+  nav.links a:hover{color:var(--ink);}
+  nav.links a.active{color:var(--ink);border-color:var(--accent);}
+
+  /* ---- pages ---- */
+  main{padding:0 0 120px;}
+  .page{display:none;animation:fade .45s ease both;}
+  .page.active{display:block;}
+  @keyframes fade{from{opacity:0;transform:translateY(6px);}to{opacity:1;transform:none;}}
+
+  section.block{padding-top:64px;}
+  h1.name{
+    font-family:"Fraunces",serif;
+    font-weight:300;
+    font-size:clamp(44px,8vw,86px);
+    line-height:0.98;letter-spacing:-0.02em;
+    margin:0 0 18px;
+  }
+  .role{
+    font-size:19px;color:var(--muted);font-weight:300;max-width:34em;margin:0 0 40px;
+  }
+  .role strong{color:var(--ink);font-weight:400;}
+
+  h2.section-title{
+    font-family:"Fraunces",serif;font-weight:400;
+    font-size:clamp(28px,4vw,40px);letter-spacing:-0.01em;
+    margin:6px 0 34px;
+  }
+
+  .lede{font-size:19px;line-height:1.7;max-width:38em;color:var(--ink);}
+  .lede p{margin:0 0 20px;}
+
+  .fields{
+    display:flex;flex-wrap:wrap;gap:8px 10px;margin:34px 0 44px;
+  }
+  .fields span{
+    font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:0.06em;
+    text-transform:uppercase;color:var(--muted);
+    border:1px solid var(--line);border-radius:2px;padding:6px 11px;
+  }
+
+  .quicklinks{display:flex;flex-wrap:wrap;gap:26px;margin-top:8px;}
+  .quicklinks a{
+    font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:0.04em;
+    border-bottom:1.5px solid var(--line);padding-bottom:2px;transition:border-color .18s;
+  }
+  .quicklinks a:hover{border-color:var(--accent);}
+  .quicklinks a::after{content:" ↗";color:var(--faint);font-size:11px;}
+
+  /* ---- publication ledger ---- */
+  .group{margin-top:52px;}
+  .group > .eyebrow{display:block;margin-bottom:4px;}
+  .group-rule{height:1px;background:var(--ink);opacity:.85;margin:10px 0 4px;}
+
+  ol.pubs{list-style:none;margin:0;padding:0;}
+  ol.pubs li{
+    display:grid;grid-template-columns:64px 1fr;gap:18px;
+    padding:20px 0;border-bottom:1px solid var(--line);
+  }
+  .yr{
+    font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--faint);
+    padding-top:2px;letter-spacing:0.02em;
+  }
+  .pub-title{font-size:17.5px;line-height:1.4;color:var(--ink);}
+  .pub-meta{margin-top:5px;font-size:14.5px;color:var(--muted);line-height:1.5;}
+  .outlet{
+    font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:0.03em;
+    color:var(--accent);text-transform:none;
+  }
+  .status{
+    font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:0.08em;
+    text-transform:uppercase;color:var(--faint);
+    border:1px solid var(--line);border-radius:2px;padding:1px 6px;margin-left:8px;
+    white-space:nowrap;
+  }
+
+  /* compact list (work in progress) */
+  ul.plain{list-style:none;margin:8px 0 0;padding:0;}
+  ul.plain li{
+    padding:13px 0;border-bottom:1px solid var(--line);font-size:16px;color:var(--ink);
+  }
+  ul.plain li .pub-meta{margin-top:3px;}
+
+  /* ---- CV timeline ---- */
+  .cv-grid{display:grid;grid-template-columns:64px 1fr;gap:18px;}
+  .cv-row{
+    display:grid;grid-template-columns:64px 1fr;gap:18px;
+    padding:16px 0;border-bottom:1px solid var(--line);
+  }
+  .cv-row .yr{padding-top:3px;}
+  .cv-role{font-size:17px;}
+  .cv-inst{font-size:14.5px;color:var(--muted);margin-top:2px;}
+  .download{
+    display:inline-block;margin-top:8px;
+    font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:0.06em;
+    text-transform:uppercase;color:var(--paper);background:var(--ink);
+    padding:12px 20px;border-radius:2px;transition:background .18s;
+  }
+  .download:hover{background:var(--accent);}
+
+  /* ---- teaching ---- */
+  .course-set{padding:22px 0;border-bottom:1px solid var(--line);}
+  .course-set .eyebrow{display:block;margin-bottom:8px;}
+  .course-set p{margin:0;font-size:17px;}
+
+  /* ---- contact ---- */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px 60px;margin-top:20px;}
+  .contact-grid .eyebrow{display:block;margin-bottom:8px;}
+  .contact-grid a{border-bottom:1px solid var(--line);padding-bottom:1px;}
+  .contact-grid a:hover{border-color:var(--accent);}
+  address{font-style:normal;line-height:1.7;}
+
+  footer{border-top:1px solid var(--line);padding:26px 0;color:var(--faint);}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:0.06em;}
+
+  @media (max-width:640px){
+    body{font-size:16px;}
+    .nav-inner{flex-direction:column;align-items:flex-start;gap:12px;}
+    nav.links{gap:16px;}
+    ol.pubs li,.cv-row,.cv-grid{grid-template-columns:48px 1fr;gap:12px;}
+    .contact-grid{grid-template-columns:1fr;gap:30px;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+  }
+  a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="#home" class="brand" data-nav>Eva O. <span>Arceo-Gómez</span></a>
+    <nav class="links">
+      <a href="#home" data-nav>Home</a>
+      <a href="#research" data-nav>Research</a>
+      <a href="#cv" data-nav>CV</a>
+      <a href="#teaching" data-nav>Teaching</a>
+      <a href="#contact" data-nav>Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ================= HOME ================= -->
+  <div class="page" id="home">
+    <section class="block">
+      <p class="eyebrow">Economist &nbsp;·&nbsp; Labor &amp; Gender</p>
+      <h1 class="name">Eva O.<br>Arceo-Gómez</h1>
+      <p class="role"><strong>Chair of the Economics Department</strong> and Associate Professor of Economics at CIDE (Centro de Investigación y Docencia Económicas), Mexico City.</p>
+
+      <div class="lede">
+        <p>My research focuses on labor and gender economics, particularly gender wage gaps and discrimination in the labor market, exploring how household structure, unpaid work, and gender norms shape women's economic outcomes and give rise to child penalties.</p>
+        <p>I also study the economic dimensions of domestic violence and its links to women's employment and social mobility. In addition, I work in health and environmental economics, examining the effects of air pollution on infant mortality, the impact of extreme temperatures on school performance, and the labor market consequences of the COVID-19 pandemic.</p>
+      </div>
+
+      <div class="fields">
+        <span>Labor economics</span>
+        <span>Gender economics</span>
+        <span>Discrimination</span>
+        <span>Empirical microeconomics</span>
+        <span>Health &amp; environment</span>
+        <span>Impact evaluation</span>
+      </div>
+
+      <div class="quicklinks">
+        <!-- REPLACE href values with your own profile URLs -->
+        <a href="mailto:eva.arceo@cide.edu">Email</a>
+        <a href="#cv" data-nav>Curriculum Vitae</a>
+        <a href="#" data-external>Google Scholar</a>
+        <a href="#" data-external>RePEc / IDEAS</a>
+      </div>
+    </section>
+  </div>
+
+  <!-- ================= RESEARCH ================= -->
+  <div class="page" id="research">
+    <section class="block">
+      <p class="eyebrow">Research</p>
+      <h2 class="section-title">Publications &amp; working papers</h2>
+
+      <div class="group">
+        <span class="eyebrow">Refereed articles</span>
+        <div class="group-rule"></div>
+        <ol class="pubs">
+          <li><div class="yr">2026</div><div>
+            <div class="pub-title">Inside the black box of child penalties: Unpaid work and household structure</div>
+            <div class="pub-meta">with S. Aguilar-Gómez &amp; E. de la Cruz Toledo · <span class="outlet">Journal of Development Economics</span></div></div></li>
+          <li><div class="yr">2024</div><div>
+            <div class="pub-title">Extreme temperatures and school performance of the poor: Evidence from Mexico</div>
+            <div class="pub-meta">with A. López-Feldman · <span class="outlet">Economics Letters</span></div></div></li>
+          <li><div class="yr">2023</div><div>
+            <div class="pub-title">International remittances and the labor market in Peru</div>
+            <div class="pub-meta">with R. H. Núñez Joyo · <span class="outlet">Economía Journal</span></div></div></li>
+          <li><div class="yr">2023</div><div>
+            <div class="pub-title">The impact of COVID-19 infection on labor market outcomes of Mexican formal workers</div>
+            <div class="pub-meta">with R. Campos-Vázquez, G. Esquivel, E. Alcaraz, L. A. Martínez &amp; N. G. López · <span class="outlet">World Development Perspectives</span></div></div></li>
+          <li><div class="yr">2022</div><div>
+            <div class="pub-title">Gender bias in evaluation processes</div>
+            <div class="pub-meta">with R. Campos · <span class="outlet">Economics of Education Review</span></div></div></li>
+          <li><div class="yr">2022</div><div>
+            <div class="pub-title">Gender stereotypes in job advertisements: What do they imply for the gender salary gap?</div>
+            <div class="pub-meta">with R. Campos, R. Badillo &amp; S. López-Araiza · <span class="outlet">Journal of Labor Research</span></div></div></li>
+          <li><div class="yr">2022</div><div>
+            <div class="pub-title">Costo económico de la impunidad</div>
+            <div class="pub-meta"><span class="outlet">Sobre México — Revista de Economía</span></div></div></li>
+          <li><div class="yr">2022</div><div>
+            <div class="pub-title">The income gradient in COVID-19 mortality and hospitalisation: An observational study with social security administrative records in Mexico</div>
+            <div class="pub-meta">with R. Campos-Vázquez, G. Esquivel, E. Alcaraz, L. A. Martínez &amp; N. G. López · <span class="outlet">The Lancet Regional Health – Americas</span></div></div></li>
+          <li><div class="yr">2021</div><div>
+            <div class="pub-title">Brechas salariales por auto-identificación indígena y rasgos lingüísticos en México</div>
+            <div class="pub-meta">with P. Torres · <span class="outlet">Sobre México — Revista de Economía</span></div></div></li>
+          <li><div class="yr">2020</div><div>
+            <div class="pub-title">Droughts and welfare: Evidence from rural Mexico</div>
+            <div class="pub-meta">with D. Hernández &amp; A. López-Feldman · <span class="outlet">Climatic Change</span></div></div></li>
+          <li><div class="yr">2019</div><div>
+            <div class="pub-title">Gender stereotypes: The case of MisProfesores.com in Mexico</div>
+            <div class="pub-meta">with R. Campos · <span class="outlet">Economics of Education Review</span></div></div></li>
+          <li><div class="yr">2019</div><div>
+            <div class="pub-title">Double discrimination: Do discriminating job ads discriminate in callbacks?</div>
+            <div class="pub-meta">with R. Campos · <span class="outlet">Journal of Economics, Race, and Policy</span></div></div></li>
+          <li><div class="yr">2018</div><div>
+            <div class="pub-title">Desigualdades en el sistema de becas para posgrado en el extranjero en México</div>
+            <div class="pub-meta">with R. Campos, E. Medina &amp; R. Badillo · <span class="outlet">Revista Mexicana de Investigación Educativa</span></div></div></li>
+          <li><div class="yr">2018</div><div>
+            <div class="pub-title">Bargaining and economic preferences by gender: Experimental evidence from Mexico</div>
+            <div class="pub-meta">with R. Campos, E. Medina &amp; R. Vélez · <span class="outlet">El Trimestre Económico</span></div></div></li>
+          <li><div class="yr">2017</div><div>
+            <div class="pub-title">Financial literacy among Mexican high school teenagers</div>
+            <div class="pub-meta">with A. Villagómez · <span class="outlet">International Review of Economics Education</span></div></div></li>
+          <li><div class="yr">2016</div><div>
+            <div class="pub-title">Does the effect of pollution on infant mortality differ between developing and developed countries? Evidence from Mexico City</div>
+            <div class="pub-meta">with R. Hanna &amp; P. Oliva · <span class="outlet">The Economic Journal</span></div></div></li>
+          <li><div class="yr">2014</div><div>
+            <div class="pub-title">Teenage pregnancy in Mexico: Evolution and consequences</div>
+            <div class="pub-meta">with R. Campos · <span class="outlet">Latin American Journal of Economics</span></div></div></li>
+          <li><div class="yr">2014</div><div>
+            <div class="pub-title">Race and marriage in the labor market: A discrimination correspondence study in a developing country</div>
+            <div class="pub-meta">with R. Campos · <span class="outlet">American Economic Review: Papers &amp; Proceedings</span></div></div></li>
+          <li><div class="yr">2014</div><div>
+            <div class="pub-title">Evolución de la brecha salarial de género en México</div>
+            <div class="pub-meta">with R. Campos · <span class="outlet">El Trimestre Económico</span></div></div></li>
+          <li><div class="yr">2010</div><div>
+            <div class="pub-title">Impact of economic crises on mortality: The case of Mexico</div>
+            <div class="pub-meta"><span class="outlet">Estudios Económicos</span></div></div></li>
+        </ol>
+      </div>
+
+      <div class="group">
+        <span class="eyebrow">Working papers</span>
+        <div class="group-rule"></div>
+        <ol class="pubs">
+          <li><div class="yr">2025</div><div>
+            <div class="pub-title">Does female work make him stay? The impact of female work on emigration <span class="status">Under review</span></div>
+            <div class="pub-meta">with A. López Marmolejo &amp; D. Ventosa-Santaulària</div></div></li>
+          <li><div class="yr">2025</div><div>
+            <div class="pub-title">Status of women in economics: Mexico</div>
+            <div class="pub-meta"><span class="outlet">International Economic Association — Working Paper</span></div></div></li>
+          <li><div class="yr">2024</div><div>
+            <div class="pub-title">Change my mind? Women and STEM fields <span class="status">R&amp;R</span></div>
+            <div class="pub-meta">with P. Guerrero Abou-Samra · <span class="outlet">Estudios Económicos</span></div></div></li>
+          <li><div class="yr">2024</div><div>
+            <div class="pub-title">Un análisis de redistribución de transferencias públicas con simulaciones de recomendaciones de política social</div>
+            <div class="pub-meta">with R. Campos &amp; A. Chiguil</div></div></li>
+          <li><div class="yr">2024</div><div>
+            <div class="pub-title">Gender wage gaps from the outset: An analysis of reservation wages in Mexico</div>
+            <div class="pub-meta">with R. Campos &amp; C. Rivas</div></div></li>
+          <li><div class="yr">2023</div><div>
+            <div class="pub-title">Discrimination going viral: Evidence from COVID-19</div>
+            <div class="pub-meta">with R. Campos &amp; R. Badillo</div></div></li>
+          <li><div class="yr">2022</div><div>
+            <div class="pub-title">Child penalties: A literature review</div>
+            <div class="pub-meta">with S. Aguilar-Gómez &amp; E. de la Cruz Toledo</div></div></li>
+          <li><div class="yr">2021</div><div>
+            <div class="pub-title">Follow the leader? Public health messaging and contention of mobility in Mexico during the COVID-19 pandemic</div>
+            <div class="pub-meta">with S. Aguilar-Gómez, E. de la Cruz &amp; P. Torres López</div></div></li>
+          <li><div class="yr">2020</div><div>
+            <div class="pub-title">Preferences for redistribution in the land of inequalities: Experimental and observational evidence for Mexico</div>
+            <div class="pub-meta">with L. G. Woo-Mora &amp; H. Bejarano</div></div></li>
+          <li><div class="yr">2019</div><div>
+            <div class="pub-title">Barriers to female labor force participation in Mexico</div>
+            <div class="pub-meta">with A. Santillán</div></div></li>
+        </ol>
+      </div>
+
+      <div class="group">
+        <span class="eyebrow">Book chapters &amp; reports</span>
+        <div class="group-rule"></div>
+        <ol class="pubs">
+          <li><div class="yr">2026</div><div>
+            <div class="pub-title">¿La economía es morada? Representación de las mujeres economistas en la academia en México</div>
+            <div class="pub-meta">in <em>La economía en morado</em> · UNAM &amp; Universidad de Guanajuato</div></div></li>
+          <li><div class="yr">2019</div><div>
+            <div class="pub-title">Mexico — Gender assessment</div>
+            <div class="pub-meta">with G. Inchauste et al. · <span class="outlet">The World Bank Group</span></div></div></li>
+          <li><div class="yr">2018</div><div>
+            <div class="pub-title">Se solicita urgente: Empleo productivo y bien remunerado. Jóvenes en el mercado laboral 2005–2017</div>
+            <div class="pub-meta">in <em>Buen diagnóstico, buena solución</em> · Fondo de Cultura Económica</div></div></li>
+          <li><div class="yr">2018</div><div>
+            <div class="pub-title">¿Quiénes son los NiNis en México?</div>
+            <div class="pub-meta">with R. Campos · in <em>Política social y bienestar. México desde el año 2000</em> · CIDE</div></div></li>
+        </ol>
+        <p class="pub-meta" style="margin-top:16px;">Additional book chapters and policy reports are listed in the <a href="#cv" data-nav style="border-bottom:1px solid var(--line);">full CV</a>.</p>
+      </div>
+
+      <div class="group">
+        <span class="eyebrow">Selected work in progress</span>
+        <div class="group-rule"></div>
+        <ul class="plain">
+          <li>Sorry, dear, I wasn't myself: Alcohol and domestic violence</li>
+          <li>Expectations in sports and domestic violence: Evidence from Mexico
+            <div class="pub-meta">with A. Parada Cervantes &amp; I. Rojas Valdés</div></li>
+          <li>Inside the black box of child penalties: Do public policies reduce the gap?
+            <div class="pub-meta">with S. Aguilar-Gómez &amp; E. de la Cruz Toledo</div></li>
+          <li>How did increases in female work change the Mexican economy?
+            <div class="pub-meta">with D. Ayala</div></li>
+          <li>Which universities promote social mobility in Mexico?
+            <div class="pub-meta">with D. Aké</div></li>
+          <li>Gender gaps in art prices: Evidence from Mexican painters
+            <div class="pub-meta">with V. Espinosa</div></li>
+        </ul>
+      </div>
+    </section>
+  </div>
+
+  <!-- ================= CV ================= -->
+  <div class="page" id="cv">
+    <section class="block">
+      <p class="eyebrow">Curriculum Vitae</p>
+      <h2 class="section-title">Appointments &amp; education</h2>
+
+      <!-- REPLACE cv.pdf with the path to your uploaded CV file -->
+      <a class="download" href="cv.pdf">Download full CV (PDF)</a>
+
+      <div class="group">
+        <span class="eyebrow">Current appointments</span>
+        <div class="group-rule"></div>
+        <div class="cv-row"><div class="yr">2026–</div><div><div class="cv-role">Chair, Economics Department</div><div class="cv-inst">CIDE, Mexico City</div></div></div>
+        <div class="cv-row"><div class="yr">2024–</div><div><div class="cv-role">Associate Professor, Economics Department</div><div class="cv-inst">CIDE, Mexico City</div></div></div>
+      </div>
+
+      <div class="group">
+        <span class="eyebrow">Previous appointments</span>
+        <div class="group-rule"></div>
+        <div class="cv-row"><div class="yr">2019–24</div><div><div class="cv-role">Professor, Economics Department</div><div class="cv-inst">Universidad Iberoamericana — incl. Coordinator, MA in Public Policy (2021–23)</div></div></div>
+        <div class="cv-row"><div class="yr">2010–19</div><div><div class="cv-role">Assistant &amp; Associate Professor, Economics Department</div><div class="cv-inst">CIDE</div></div></div>
+        <div class="cv-row"><div class="yr">2016–17</div><div><div class="cv-role">Visiting Scholar, Center for Labor Economics</div><div class="cv-inst">University of California, Berkeley</div></div></div>
+        <div class="cv-row"><div class="yr">2009–10</div><div><div class="cv-role">Postdoctoral Fellow, Centro de Estudios Económicos</div><div class="cv-inst">El Colegio de México</div></div></div>
+      </div>
+
+      <div class="group">
+        <span class="eyebrow">Education</span>
+        <div class="group-rule"></div>
+        <div class="cv-row"><div class="yr">2009</div><div><div class="cv-role">Ph.D. in Economics</div><div class="cv-inst">University of California, Berkeley</div></div></div>
+        <div class="cv-row"><div class="yr">2004</div><div><div class="cv-role">M.A. in Economics</div><div class="cv-inst">El Colegio de México</div></div></div>
+        <div class="cv-row"><div class="yr">2001</div><div><div class="cv-role">B.A. in Economics (with Honors)</div><div class="cv-inst">Tecnológico de Monterrey</div></div></div>
+      </div>
+
+      <div class="group">
+        <span class="eyebrow">Selected fellowships &amp; awards</span>
+        <div class="group-rule"></div>
+        <ul class="plain">
+          <li>Premio de Economía Víctor L. Urquidi — El Colegio de México</li>
+          <li>Best Poster, EALE Annual Meeting</li>
+          <li>Teaching Award, Economics Department, CIDE</li>
+          <li>CONACYT–UC MEXUS Fellowship</li>
+          <li>Fox International Fellowship, Yale University</li>
+        </ul>
+      </div>
+    </section>
+  </div>
+
+  <!-- ================= TEACHING ================= -->
+  <div class="page" id="teaching">
+    <section class="block">
+      <p class="eyebrow">Teaching</p>
+      <h2 class="section-title">Courses &amp; advising</h2>
+
+      <div class="lede" style="margin-bottom:20px;">
+        <p>I teach across the undergraduate, master's, and doctoral programs, with an emphasis on labor economics, econometrics, and program evaluation, and I supervise theses at each level.</p>
+      </div>
+
+      <div class="course-set">
+        <span class="eyebrow">Undergraduate</span>
+        <p>Labor Economics · Econometrics I · Introduction to Economics</p>
+      </div>
+      <div class="course-set">
+        <span class="eyebrow">MA in Economics</span>
+        <p>Statistics I · Applied Microeconometrics · Program Evaluation · Labor Economics · Thesis Seminar</p>
+      </div>
+      <div class="course-set">
+        <span class="eyebrow">MA in Public Policy · MA in Journalism for Public Policy</span>
+        <p>Evaluation of Social Programs · Quantitative Economics for Public Policy · Introduction to Economics</p>
+      </div>
+      <div class="course-set">
+        <span class="eyebrow">PhD</span>
+        <p>Research Seminar</p>
+      </div>
+
+      <div class="group">
+        <span class="eyebrow">Thesis advising</span>
+        <div class="group-rule"></div>
+        <div class="lede" style="margin-top:16px;">
+          <p>I have advised numerous undergraduate and graduate theses at CIDE, Universidad Iberoamericana, and El Colegio de México, several of which have received best-thesis distinctions and national awards. A full list of advisees is available in the CV.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ================= CONTACT ================= -->
+  <div class="page" id="contact">
+    <section class="block">
+      <p class="eyebrow">Contact</p>
+      <h2 class="section-title">Get in touch</h2>
+
+      <div class="contact-grid">
+        <div>
+          <span class="eyebrow">Email</span>
+          <a href="mailto:eva.arceo@cide.edu">eva.arceo@cide.edu</a>
+        </div>
+        <div>
+          <span class="eyebrow">Phone</span>
+          <div>(+52) 55 5727 9800 · ext. 2724</div>
+        </div>
+        <div>
+          <span class="eyebrow">Office</span>
+          <address>
+            CIDE — División de Economía<br>
+            Carretera México–Toluca 3655<br>
+            Lomas de Santa Fe<br>
+            01210 Mexico City, Mexico
+          </address>
+        </div>
+        <div>
+          <span class="eyebrow">Elsewhere</span>
+          <!-- REPLACE href values with your own profile URLs -->
+          <div style="display:flex;flex-direction:column;gap:8px;">
+            <a href="#" data-external>Google Scholar</a>
+            <a href="#" data-external>RePEc / IDEAS</a>
+            <a href="#" data-external>ORCID</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Eva O. Arceo-Gómez</span>
+    <span>CIDE · Mexico City</span>
+  </div>
+</footer>
+
+<script>
+  const pages = document.querySelectorAll('.page');
+  const navLinks = document.querySelectorAll('nav.links a');
+
+  function show(id){
+    if(!document.getElementById(id)) id = 'home';
+    pages.forEach(p => p.classList.toggle('active', p.id === id));
+    navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#'+id));
+    window.scrollTo(0, 0);
+  }
+
+  // internal navigation — pure show/hide, no URL changes (works inside sandboxed viewers)
+  document.querySelectorAll('[data-nav]').forEach(el=>{
+    el.addEventListener('click', e=>{
+      e.preventDefault();
+      show(el.getAttribute('href').replace('#',''));
+    });
+  });
+
+  // placeholder external links do nothing until real URLs are added
+  document.querySelectorAll('[data-external]').forEach(el=>{
+    el.addEventListener('click', e=>{ if(el.getAttribute('href')==='#') e.preventDefault(); });
+  });
+
+  show('home');
+</script>
+</body>
+</html>
